@@ -1,7 +1,7 @@
 ### Estória 1
-Como um [gestor da biblioteca]
-Eu preciso [cadastrar um novo aluno]
-Para que eu possa [garantir que o aluno realize empréstimos]
+* Como um [gestor da biblioteca]
+* Eu preciso [cadastrar um novo aluno]
+* Para que eu possa [garantir que o aluno realize empréstimos]
 **Critérios de Aceitação**
 Critério 1 - Para que o aluno seja cadastrado é necessário que sejam informados: nome e matricula 
 
