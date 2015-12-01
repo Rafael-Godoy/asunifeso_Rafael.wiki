@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/15641793/11517440/9ba4afca-9870-11e5-8112-db7332d2c213.jpg)
+
 # Tática
 
 ## Prevent Faults
